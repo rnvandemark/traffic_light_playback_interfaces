@@ -2,8 +2,11 @@
 
 # Goal
 
-# The characteristics found of the audio at the specified URL
-LabeledAudioCharacteristics labeled_audio_characteristics
+# 
+string local_url
+
+# 
+traffic_light_mcu_interfaces/TrafficLightPlan plan
 
 ---
 

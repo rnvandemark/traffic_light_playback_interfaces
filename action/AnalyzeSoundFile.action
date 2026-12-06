@@ -6,6 +6,24 @@
 # The local path of the sound file.
 string local_url
 
+# The frame size to use for analysis.
+uint32 sample_rate
+
+# The frame size to use for onset detection.
+uint32 onset_detection_frame_size
+
+# The hop size to use for onset detection.
+uint32 onset_detection_hop_size
+
+# The frame size to use for pitch detection.
+uint32 pitch_detection_frame_size
+
+# The hop size to use for pitch detection.
+uint32 pitch_detection_hop_size
+
+# The hop size to use for volume calculation.
+float64 volume_calculation_hop_size
+
 # The onset detection algorithm to use.
 OnsetDetectionAlgorithms onset
 
@@ -19,8 +37,8 @@ WindowingAlgorithms window
 
 # Result
 
-# The characteristics of the audio that were found.
-AudioCharacteristics characteristics
+# 
+traffic_light_mcu_interfaces/TrafficLightPlan plan
 
 ---
 
@@ -41,8 +59,14 @@ uint8 STATUS_FINISHED_BEAT_DETECTION = 4
 # The analysis' pitch detection finished.
 uint8 STATUS_FINISHED_PITCH_DETECTION = 5
 
+# The analysis' loudness calculation finished.
+uint8 STATUS_FINISHED_LOUDNESS_CALCULATION = 6
+
+# The analysis' state calculation finished.
+uint8 STATUS_FINISHED_STATE_PLANNING = 7
+
 # The analysis' entire pipeline finished.
-uint8 STATUS_FINISHED_ANALYSIS = 6
+uint8 STATUS_FINISHED_ANALYSIS = 8
 
 # The analysis milestone that was most recently completed, set to one of the
 # above constants.

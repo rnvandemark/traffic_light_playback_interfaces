@@ -18,13 +18,17 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(traffic_light_playback_interfaces
     "action/AnalyzeSoundFile.action"
     "action/DownloadAudio.action"
+    "action/PlanTrafficLightStates.action"
     "action/PlaySoundFile.action"
     "msg/AudioCharacteristics.msg"
     "msg/LabeledAudioCharacteristics.msg"
     "msg/OnsetDetectionAlgorithms.msg"
+    "msg/PlaybackEvent.msg"
     "msg/PlaybackUpdate.msg"
     "msg/RhythmDetectionAlgorithms.msg"
+    "msg/TrafficLightStates.msg"
     "msg/WindowingAlgorithms.msg"
+    "srv/PreparePlayback.srv"
     "srv/RequestPlaybackCommand.srv"
     DEPENDENCIES builtin_interfaces
 )
